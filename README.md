@@ -51,6 +51,15 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Resilience, cancellation, and tests](./AspNet_Core_Rest_Endpoint_Part_4_of_4_Resilience_Cancellation_And_Tests.md) (questions 073-075)
   - [Executable order API and checks](./examples/RestOrders.Checks/Program.cs)
 
+- [SQL Server and PostgreSQL: queries under pressure - November 24, 2026](./Sql_Server_PostgreSql_Queries_Under_Pressure.md) (with runnable SQL checks)
+  - [Part 1/4 - Joins, filters, and existence](./Sql_Server_PostgreSql_Part_1_of_4_Joins_Filters_And_Existence.md) (questions 076-078)
+  - [Part 2/4 - Windows, query structure, and data design](./Sql_Server_PostgreSql_Part_2_of_4_Windows_Structure_And_Data_Design.md) (questions 079-081)
+  - [Part 3/4 - Indexes and slow queries](./Sql_Server_PostgreSql_Part_3_of_4_Indexes_And_Slow_Queries.md) (questions 082-085)
+  - [Part 4/4 - Transactions, versions, and deadlocks](./Sql_Server_PostgreSql_Part_4_of_4_Transactions_Versions_And_Deadlocks.md) (questions 086-088)
+  - [SQL Server checks](./examples/SqlQueriesUnderPressure/sql-server.sql) and [PostgreSQL checks](./examples/SqlQueriesUnderPressure/postgresql.sql)
+
+Copy-ready text exports and infographics remain local and are excluded from Git.
+
 The calendar runs from November 2 through December 27, 2026:
 
 - **Tuesday:** related interview questions, reasoning, and trade-offs.

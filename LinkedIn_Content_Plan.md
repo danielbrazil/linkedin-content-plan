@@ -191,6 +191,8 @@ Research basis: [S6], [S10], [S11].
 
 **Format:** Interview-question roundup.
 
+Editorial update: prepared as four beginner-friendly posts covering questions 076-088, with a [companion article and runnable SQL Server/PostgreSQL checks](./Sql_Server_PostgreSql_Queries_Under_Pressure.md). Availability on GitHub does not imply publication on LinkedIn. Copy-ready text and four infographics stay local. This split brings the calendar to 37 individual posts across its original 16 topic slots; the November 26 topic is unchanged.
+
 076. How do inner joins, outer joins, and cross joins affect result sets?
 077. When should filtering occur in WHERE rather than HAVING?
 078. When should a query use EXISTS rather than IN or a join?
