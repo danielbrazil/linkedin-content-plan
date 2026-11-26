@@ -58,6 +58,13 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Transactions, versions, and deadlocks](./Sql_Server_PostgreSql_Part_4_of_4_Transactions_Versions_And_Deadlocks.md) (questions 086-088)
   - [SQL Server checks](./examples/SqlQueriesUnderPressure/sql-server.sql) and [PostgreSQL checks](./examples/SqlQueriesUnderPressure/postgresql.sql)
 
+- [Diagnosing a slow EF Core endpoint - November 26, 2026](./Ef_Core_Slow_Endpoint.md) (with runnable checks)
+  - [Part 1/4 - Find where the time goes](./Ef_Core_Slow_Endpoint_Part_1_of_4_Context_Tracking_And_Loading.md) (questions 089-091)
+  - [Part 2/4 - Fix the work you found](./Ef_Core_Slow_Endpoint_Part_2_of_4_Query_Counts_Projection_And_Splits.md) (questions 092-094)
+  - [Part 3/4 - If one query is still slow](./Ef_Core_Slow_Endpoint_Part_3_of_4_Translation_Pages_And_Migrations.md) (questions 095-097)
+  - [Part 4/4 - Verify before release](./Ef_Core_Slow_Endpoint_Part_4_of_4_Transactions_Concurrency_And_Parameters.md) (questions 098-100)
+  - [Executable query checks](./examples/SlowOrderHistory/Program.cs) (SQLite execution; SQL Server/PostgreSQL translation only)
+
 Copy-ready text exports and infographics remain local and are excluded from Git.
 
 The calendar runs from November 2 through December 27, 2026:

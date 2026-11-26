@@ -213,6 +213,8 @@ Editorial update: prepared as four beginner-friendly posts covering questions 07
 
 **Format:** Concept explanation with examples to be developed later.
 
+Editorial update: prepared as four beginner-friendly posts covering questions 089-100, with a [companion article and runnable query checks](./Ef_Core_Slow_Endpoint.md). Execution checks use isolated SQLite; SQL Server/PostgreSQL checks generate provider SQL without server connections. Availability on GitHub does not imply publication on LinkedIn. Copy-ready text and four infographics stay local. The calendar now has 40 individual posts across its original 16 topic slots.
+
 **Planned example context:** An order-history query examined in both SQL Server and PostgreSQL.
 
 089. What responsibilities and lifetime constraints does DbContext have?
