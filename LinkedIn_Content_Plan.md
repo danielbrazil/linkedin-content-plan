@@ -240,6 +240,8 @@ Research basis: [S3], [S12].
 
 **Format:** Interview-question roundup.
 
+Editorial update: prepared as four connected, beginner-friendly posts covering questions 101-113, with a [companion article and interactive browser lab](./JavaScript_Browser_Execution.md). The lab follows product-search callbacks, object sharing, execution order, and stale-response prevention. Fourteen Node tests and separate real-browser checks were run. Availability on GitHub does not imply publication on LinkedIn. Copy-ready text and four infographics stay local. The calendar now has 43 individual posts across its original 16 topic slots.
+
 101. How do var, let, and const differ in scope, hoisting, and initialization?
 102. How do lexical scope and closures affect captured variables?
 103. How is this determined in regular functions, methods, and arrow functions?

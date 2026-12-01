@@ -65,6 +65,15 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Verify before release](./Ef_Core_Slow_Endpoint_Part_4_of_4_Transactions_Concurrency_And_Parameters.md) (questions 098-100)
   - [Executable query checks](./examples/SlowOrderHistory/Program.cs) (SQLite execution; SQL Server/PostgreSQL translation only)
 
+- [JavaScript: what actually runs in the browser? - December 1, 2026](./JavaScript_Browser_Execution.md) (with an interactive browser lab)
+  - [Part 1/4 - Which values does the callback see?](./JavaScript_Browser_Part_1_of_4_Scope_Closures_And_This.md) (questions 101-104)
+  - [Part 2/4 - Which objects are shared?](./JavaScript_Browser_Part_2_of_4_Objects_Equality_And_Copies.md) (questions 105-107)
+  - [Part 3/4 - When does the callback run?](./JavaScript_Browser_Part_3_of_4_Event_Loop_And_Promises.md) (questions 108-110)
+  - [Part 4/4 - Which result may update the page?](./JavaScript_Browser_Part_4_of_4_Events_Input_And_Stale_Results.md) (questions 111-113)
+  - [Browser lab and local server](./examples/BrowserJavaScript/package.json) and [executable checks](./examples/BrowserJavaScript/search.test.mjs)
+
+Availability on GitHub does not imply publication on LinkedIn.
+
 Copy-ready text exports and infographics remain local and are excluded from Git.
 
 The calendar runs from November 2 through December 27, 2026:

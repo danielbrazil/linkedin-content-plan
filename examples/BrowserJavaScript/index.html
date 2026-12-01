@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What runs in the browser? Learning lab</title>
+  <style>
+    body { font: 1.1rem/1.6 system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; color: #162941; }
+    input, button { font: inherit; padding: .5rem; }
+    section { border-top: 1px solid #cbd5e1; margin-top: 2rem; padding-top: 1rem; }
+    pre { white-space: pre-wrap; background: #eef5fa; padding: 1rem; }
+    li { margin: .6rem 0; }
+  </style>
+</head>
+<body>
+  <h1>What actually runs in the browser?</h1>
+  <p>A local learning lab, not a production storefront. No external services or tracking.</p>
+  <section aria-labelledby="search-title">
+    <h2 id="search-title">1. Ana searches for a product</h2>
+    <label for="query">Product name</label>
+    <input id="query" type="search" autocomplete="off" maxlength="80">
+    <p>Type <code>c</code>, pause, then type <code>co</code>. Short queries have slower simulated responses.
+      Type <code>error</code> to inspect an HTTP (Hypertext Transfer Protocol) failure.</p>
+    <p id="status" role="status">Enter a product name.</p>
+    <ul id="results"></ul>
+    <p id="selection" role="status">No product selected.</p>
+  </section>
+  <section aria-labelledby="loop-title">
+    <h2 id="loop-title">2. Predict the execution order</h2>
+    <button id="trace" type="button">Run event-loop trace</button>
+    <pre id="trace-output" aria-live="polite">No trace yet.</pre>
+    <p>Current synchronous code finishes before queued promise callbacks.
+      A zero-delay timer is not an immediate call.</p>
+  </section>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
