@@ -72,6 +72,13 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Which result may update the page?](./JavaScript_Browser_Part_4_of_4_Events_Input_And_Stale_Results.md) (questions 111-113)
   - [Browser lab and local server](./examples/BrowserJavaScript/package.json) and [executable checks](./examples/BrowserJavaScript/search.test.mjs)
 
+- [React: rendering, state, and hooks - December 8, 2026](./React_Rendering_State_And_Hooks.md)
+  - [Part 1/4 - Render, commit, and keys](./React_Rendering_Part_1_of_4_Render_Commit_And_Keys.md) (questions 126-128)
+  - [Part 2/4 - Snapshots, batching, and hook order](./React_Rendering_Part_2_of_4_Snapshots_Batching_And_Hooks.md) (questions 129-132)
+  - [Part 3/4 - Effects and cleanup](./React_Rendering_Part_3_of_4_Effects_And_Cleanup.md) (questions 133-135)
+  - [Part 4/4 - Refs, ownership, and reducers](./React_Rendering_Part_4_of_4_Refs_Ownership_And_Reducers.md) (questions 136-138)
+  - [Runnable order-editor checks](./examples/ReactOrderState/orders.test.mjs)
+
 Availability on GitHub does not imply publication on LinkedIn.
 
 Copy-ready text exports and infographics remain local and are excluded from Git.

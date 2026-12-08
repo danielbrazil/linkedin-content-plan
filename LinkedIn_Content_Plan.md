@@ -287,6 +287,8 @@ Research basis: [S4], [S13].
 
 **Format:** Interview-question roundup.
 
+Editorial update: prepared as four connected posts covering questions 126-138, with a [companion article and runnable order-editor checks](./React_Rendering_State_And_Hooks.md). Copy-ready text and four infographics stay local.
+
 126. What happens during React's render and commit phases?
 127. How do reconciliation and stable keys affect component identity?
 128. How do props and state differ, and why should render logic remain pure?
