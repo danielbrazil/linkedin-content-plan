@@ -1,0 +1,14 @@
+{
+  "name": "type-safe-api-learning",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --project tsconfig.checks.json",
+    "test": "npm run typecheck && npm run build && node --test",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

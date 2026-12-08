@@ -72,6 +72,13 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Which result may update the page?](./JavaScript_Browser_Part_4_of_4_Events_Input_And_Stale_Results.md) (questions 111-113)
   - [Browser lab and local server](./examples/BrowserJavaScript/package.json) and [executable checks](./examples/BrowserJavaScript/search.test.mjs)
 
+- [Type-safe API boundaries with TypeScript - December 3, 2026](./TypeScript_Type_Safe_Api_Boundaries.md)
+  - [Part 1/4 - Compile-time checks and trust](./TypeScript_Api_Part_1_of_4_Compile_Time_And_Trust.md) (questions 114-116)
+  - [Part 2/4 - Unions, narrowing, and states](./TypeScript_Api_Part_2_of_4_Unions_Narrowing_And_States.md) (questions 117-119)
+  - [Part 3/4 - Generics, keys, and utilities](./TypeScript_Api_Part_3_of_4_Generics_Keys_And_Utilities.md) (questions 120-122)
+  - [Part 4/4 - Null, assertions, and validation](./TypeScript_Api_Part_4_of_4_Null_Assertions_And_Validation.md) (questions 123-125)
+  - [Runnable validated client](./examples/TypeSafeApi/src/orders.ts), [demo](./examples/TypeSafeApi/src/demo.ts), and [checks](./examples/TypeSafeApi/package.json)
+
 - [React: rendering, state, and hooks - December 8, 2026](./React_Rendering_State_And_Hooks.md)
   - [Part 1/4 - Render, commit, and keys](./React_Rendering_Part_1_of_4_Render_Commit_And_Keys.md) (questions 126-128)
   - [Part 2/4 - Snapshots, batching, and hook order](./React_Rendering_Part_2_of_4_Snapshots_Batching_And_Hooks.md) (questions 129-132)

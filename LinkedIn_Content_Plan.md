@@ -264,6 +264,8 @@ Editorial update: prepared as four connected, beginner-friendly posts covering q
 
 **Planned example context:** A typed API client that accepts untrusted JSON and models loading, success, and failure.
 
+Editorial update: prepared as four connected posts covering questions 114-125, with a [companion article and runnable validated order client](./TypeScript_Type_Safe_Api_Boundaries.md). The example rejects a numeric-string total instead of trusting an assertion and models explicit loading, success, and error states. Copy-ready text and four infographics stay local.
+
 114. What does TypeScript check at compile time, and what remains unchecked at runtime?
 115. When should you use unknown, any, or never?
 116. When should you choose an interface rather than a type alias?
