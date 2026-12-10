@@ -313,6 +313,8 @@ Editorial update: prepared as four connected posts covering questions 126-138, w
 
 **Planned example context:** A typed search screen with asynchronous results, filters, and accessible loading/error states.
 
+Editorial update: prepared as four connected posts covering questions 139-150, with a [companion article and runnable search checks](./React_Resilient_Search.md). The example covers stale responses, empty states, and keyboard recovery. Copy-ready text and infographics stay local. This brings the calendar to 52 individual posts across its original 16 topic slots.
+
 139. How should reusable behavior be extracted into a custom hook?
 140. How should a React screen represent loading, empty, error, and success states?
 141. How should Effects or a data-fetching library prevent request races and handle cancellation?

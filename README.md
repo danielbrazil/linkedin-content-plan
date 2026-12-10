@@ -86,6 +86,13 @@ C# and .NET, ASP.NET Core, JavaScript and TypeScript, React, Angular, SQL Server
   - [Part 4/4 - Refs, ownership, and reducers](./React_Rendering_Part_4_of_4_Refs_Ownership_And_Reducers.md) (questions 136-138)
   - [Runnable order-editor checks](./examples/ReactOrderState/orders.test.mjs)
 
+- [Building a resilient React search screen - December 10, 2026](./React_Resilient_Search.md) (local review draft)
+  - [Part 1/4 - Requests and feedback](./React_Search_Part_1_of_4_Requests_And_Feedback.md) (questions 139-141)
+  - [Part 2/4 - State and performance](./React_Search_Part_2_of_4_State_And_Performance.md) (questions 142-144)
+  - [Part 3/4 - Context, forms, and errors](./React_Search_Part_3_of_4_Context_Forms_And_Errors.md) (questions 145-147)
+  - [Part 4/4 - Delivery and testing](./React_Search_Part_4_of_4_Delivery_And_Testing.md) (questions 148-150)
+  - [Runnable search interaction checks](./examples/ReactResilientSearch/search.test.mjs)
+
 Availability on GitHub does not imply publication on LinkedIn.
 
 Copy-ready text exports and infographics remain local and are excluded from Git.
